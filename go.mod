@@ -3,7 +3,7 @@ module github.com/creachadair/getpass
 go 1.26.0
 
 require (
-	github.com/creachadair/command v0.2.12
+	github.com/creachadair/command v0.2.13
 	github.com/creachadair/flax v0.1.0
 	golang.org/x/sys v0.49.0
 	golang.org/x/term v0.47.0
